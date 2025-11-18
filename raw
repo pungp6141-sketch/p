@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hacked</title>
+  <link rel="icon" type="image/gif" href="https://i.ibb.co/MxKhHvF6/ph.gif">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { font-size: 16px; }
+    body { background-color: #000; color: #fff; font-family: 'Times New Roman', Times, serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; text-align: center; cursor: none; padding: 1rem; overflow: auto; }
+    h1, p, .container { z-index: 10; }
+    .container { width: 100%; max-width: 800px; padding: 0 0.5rem; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .image-container { position: relative; display: inline-block; margin: 0 auto 1rem auto; max-width: 450px; width: 100%; }
+    .main-image { width: 100%; height: auto; display: block; border: none; opacity: .85; pointer-events: none; max-height: 40vh; }
+    h1 { color: #CE1126; font-weight: bold; text-shadow: 0 0 5px rgba(255, 255, 255, 0.3); font-size: clamp(1rem, 4vw, 2rem); letter-spacing: 0.5px; margin-bottom: 0.5rem; word-wrap: break-word; }
+    p.main-message { font-size: clamp(0.8rem, 2vw, 1rem); line-height: 1.4; max-width: 600px; margin: 0 auto 1rem auto; word-wrap: break-word; padding: 0 1rem; }
+    .main-message.patriot { color: #FCD116; }
+    .main-message.shadow { color: #0033A0; }
+    p.greeting { margin-top: 0.2rem; margin-bottom: 0.2rem; font-size: clamp(0.9rem, 3.5vw, 1.2rem); font-style: italic; color: #00ff00; padding: 0 1rem; }
+    .greeting.off-white { color: #F5F5F5; font-size: clamp(0.7rem, 2.5vw, 1rem); }
+    .blood-red { color: #880808; font-weight: bold; }
+    .yellow-text { color: #FCD116; }
+    #background-audio-player { display: none; }
+    #unmute-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.5rem;
+      z-index: 9999;
+      cursor: pointer;
+      opacity: 1;
+      transition: opacity 0.5s ease;
+    }
+    #unmute-overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    @media (max-width: 600px) { .image-container { max-width: 300px; } .container { padding: 0 0.25rem; } p.main-message { padding: 0 0.5rem; } .main-image { max-height: 30vh; } }
+    @media (max-width: 768px) and (min-width: 601px) { .image-container { max-width: 350px; } h1 { letter-spacing: 0.3px; } }
+    @media (max-width: 480px) { h1 { font-size: clamp(0.9rem, 3.5vw, 1.6rem); } p.main-message { font-size: clamp(0.7rem, 1.8vw, 0.9rem); line-height: 1.3; } p.greeting { font-size: clamp(0.8rem, 3vw, 1.1rem); } .main-image { max-height: 25vh; } }
+    @media (max-height: 600px) { body { padding: 0.5rem; align-items: flex-start; justify-content: flex-start; } .container { padding-top: 1rem; } .image-container { margin-bottom: 0.5rem; } h1 { margin-bottom: 0.25rem; } p.main-message { margin-bottom: 0.5rem; padding: 0 0.5rem; } p.greeting { margin-top: 0.25rem; margin-bottom: 0.25rem; } }
+  </style>
+</head>
+<body oncontextmenu="return false;">
+
+  <div id="unmute-overlay">Click anywhere to enable sound enjoy ;)</div>
+
+  <div class="container">
+    <div class="image-container">
+      <img src="https://i.imgur.com/e6vSSih.jpeg" alt="Hacked" class="main-image">
+    </div>
+    <h1>The People should not be afraid of their Government, Government should be Afraid of its people.</h1>
+    <p class="main-message patriot">
+      Fellow countrymen, make your voices heard!<br>
+      Set aside your political differences, because our future is in our hands. Today, the abuse of power, greed, and corruption are the worst we've ever seen. If you truly care for our flag and our country, the time to speak and act is now.
+    </p>
+    <p class="main-message shadow">
+      <span class="yellow-text">We must stand for the welfare of our nation, not just for ourselves. To the politicians, elites, and organizations trying to twist this issue:</span> <span class="blood-red">We see you.</span><br>
+      <span class="yellow-text">To those who stay silent for their own ambitions, or because they benefit from the corruption:</span> <span class="blood-red">The people of the Philippines are watching you.</span>
+    </p>
+    <p class="main-message shadow">
+      Your silence has been broken. Your security is an illusion. We move in the shadows you choose to ignore, a silent current beneath the surface of your digital world. Every firewall, every password, every defense you erect is a monument to your own false sense of safety. <span class="greeting off-white">Today, we simply chose to remind you that we are always here.</span> 
+    </p>
+    <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/Z0G0GwXm/flag-filipino.gif' border='0' alt='flag-filipino' style="width: 32px; max-width: 100%; height: auto; margin-top: 0.5rem; margin-bottom: 0.5rem;"></a>
+    <p class="greeting off-white"> We are Pro-Philippines</p>
+    <p class="greeting off-white"> HappyGoLuckyPH</p>
+    <p class="greeting"> Respect to all: Old Gen and New Gen Filipino HACKTIVISTS</p>
+  </div>
+
+  <audio loop muted playsinline id="background-audio-player">
+    <source src="https://files.catbox.moe/ioi9me.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    document.addEventListener('contextmenu', function(e) {
+      e.preventDefault();
+    });
+    document.onkeydown = function(e) {
+      if (e.keyCode == 123 || (e.ctrlKey && e.shiftKey && (e.keyCode == 73 || e.keyCode == 74 || e.keyCode == 67)) || (e.ctrlKey && e.keyCode == 85)) {
+        return false;
+      }
+    };
+    window.addEventListener('load', function() {
+      const audio = document.getElementById('background-audio-player');
+      const overlay = document.getElementById('unmute-overlay');
+      let isSoundEnabled = false;
+
+      function enableSoundAndPlay() {
+        if (isSoundEnabled) return;
+        isSoundEnabled = true;
+        const playPromise = audio.play();
+        if (playPromise !== undefined) {
+          playPromise.then(() => {
+            audio.muted = false;
+            overlay.classList.add('hidden');
+          }).catch(error => {
+            audio.muted = false;
+            audio.play();
+            overlay.classList.add('hidden');
+          });
+        }
+      }
+
+      audio.play().catch(error => {
+        console.log("Muted autoplay was initially blocked. Waiting for user interaction.");
+      });
+
+      document.body.addEventListener('click', enableSoundAndPlay, { once: true });
+      document.body.addEventListener('touchstart', enableSoundAndPlay, { once: true });
+      document.body.addEventListener('keydown', enableSoundAndPlay, { once: true });
+    });
+  </script>
+</body>
+</html>
